@@ -109,7 +109,7 @@ export class OverflowList extends DeclarativeShadowElement {
     // Add event listener for reflow requests
     this.addEventListener(
       'reflow',
-      /** @param {CustomEvent<{lastVisibleElement?: HTMLElement}>} event */ (event) => {
+      /** @param {CustomEvent<{lastVisibleElement?: HTMLElement}>} event */(event) => {
         this.#reflowItems(0, event.detail.lastVisibleElement);
       }
     );
@@ -141,7 +141,7 @@ export class OverflowList extends DeclarativeShadowElement {
     return typeof Theme?.utilities?.scheduler?.schedule === 'function'
       ? Theme.utilities.scheduler.schedule
       : /** @param {FrameRequestCallback} callback */ (callback) =>
-          requestAnimationFrame(() => setTimeout(callback, 0));
+        requestAnimationFrame(() => setTimeout(callback, 0));
   }
 
   #scheduled = false;

@@ -32,11 +32,16 @@
         assign loading = 'lazy'
       -%}
 
+      {%- liquid
+        assign slide_image_alt = block.settings.image_1.alt | default: ""
+        assign video_poster_alt = block.settings.video_1.preview_image.alt | default: ""
+      -%}
+
       {%- if block.settings.media_type_1 == 'image' -%}
         {{
           block.settings.image_1
           | image_url: width: 3840
-          | image_tag: height: height, sizes: sizes, widths: widths, class: 'layered-slideshow__image', loading: loading
+          | image_tag: height: height, sizes: sizes, widths: widths, class: 'layered-slideshow__image', loading: loading, alt: slide_image_alt
         }}
       {%- else -%}
         {%- if block.settings.video_1.preview_image -%}
@@ -48,7 +53,8 @@
               sizes: sizes,
               widths: widths,
               loading: loading,
-              class: 'layered-slideshow__video-poster'
+              class: 'layered-slideshow__video-poster',
+              alt: video_poster_alt
           }}
         {%- endif -%}
         {{

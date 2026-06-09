@@ -40,6 +40,7 @@
   assign widths = '240, 352, 832, 1200, 1600, 1920, 2048'
 %}
 
+{%- assign image_alt = block_settings.image.alt | default: "" -%}
 {% capture image %}
   {%- if block_settings.image -%}
     {{
@@ -51,7 +52,8 @@
         height: block_settings.image.height,
         class: 'image-block__image border-style',
         style: image_border_style,
-        sizes: sizes
+        sizes: sizes,
+        alt: image_alt
     }}
   {%- else -%}
     <div class="placeholder-image border-style size-style" style="{{ image_border_style }}">

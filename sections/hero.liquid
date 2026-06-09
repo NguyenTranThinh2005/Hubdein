@@ -114,6 +114,7 @@
   endif
 %}
 
+{%- assign hero_image_alt = section.settings.image_1.alt | default: "" -%}
 {% capture media_slot_1 %}
   {%- if media_1 == 'image' and media_1_mobile == 'image' -%}
     {%- comment -%} Both desktop and mobile are images. Assume similar images, and this is art direction: use picture element. {%- endcomment -%}
@@ -139,7 +140,7 @@
           width: section.settings.image_1.width,
           widths: widths,
           height: section.settings.image_1.height,
-          alt: section.settings.image_1.alt | default: "",
+          alt: hero_image_alt,
           class: 'hero__media',
           sizes: sizes,
           fetchpriority: fetch_priority,
@@ -155,7 +156,7 @@
           width: section.settings.image_1.width,
           widths: widths,
           height: section.settings.image_1.height,
-          alt: section.settings.image_1.alt | default: "",
+          alt: hero_image_alt,
           class: 'hero__media',
           sizes: sizes,
           fetchpriority: fetch_priority,
