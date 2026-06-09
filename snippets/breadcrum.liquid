@@ -1,0 +1,19 @@
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ routes.root_url }}">Home</a>
+
+  {% if collection %}
+    <span> / </span>
+    {{ collection.title | link_to: collection.url }}
+  {% endif %}
+
+  {% if product %}
+    <span> / </span>
+    <span>{{ product.title }}</span>
+  {% elsif collection %}
+    <span> / </span>
+    <span>{{ collection.title }}</span>
+  {% elsif page %}
+    <span> / </span>
+    <span>{{ page.title }}</span>
+  {% endif %}
+</nav>

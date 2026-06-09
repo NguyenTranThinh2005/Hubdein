@@ -1,0 +1,313 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection_list_3ejxRy": {
+      "type": "collection-list",
+      "blocks": {
+        "group_KNYFmf": {
+          "type": "group",
+          "name": "t:names.header",
+          "disabled": true,
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 8,
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "fit-content",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_EjD6fk": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<h3><em><strong>Không Gian</strong></em></h3>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h2",
+                "font": "var(--font-primary--family)",
+                "font_size": "",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground-heading)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 70,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_EjD6fk"
+          ]
+        },
+        "button_83aPXc": {
+          "type": "button",
+          "name": "t:names.button",
+          "disabled": true,
+          "settings": {
+            "label": "View All",
+            "link": "shopify://collections/khong-gian",
+            "open_in_new_tab": false,
+            "style_class": "link",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "fit-content",
+            "custom_width_mobile": 26
+          },
+          "blocks": {}
+        },
+        "static-collection-card": {
+          "type": "_collection-card",
+          "name": "t:names.collection_card",
+          "static": true,
+          "settings": {
+            "placement": "on_image",
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "collection_card_gap": 8,
+            "inherit_color_scheme": true,
+            "color_scheme": "scheme-5",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 8
+          },
+          "blocks": {
+            "collection_title_dNxGHW": {
+              "type": "collection-title",
+              "name": "t:names.collection_title",
+              "settings": {
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h5",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "collection-card-image": {
+              "type": "_collection-card-image",
+              "static": true,
+              "settings": {
+                "image_ratio": "portrait",
+                "toggle_overlay": true,
+                "overlay_color": "#0000006b",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "collection_title_dNxGHW"
+          ]
+        }
+      },
+      "block_order": [
+        "group_KNYFmf",
+        "button_83aPXc"
+      ],
+      "name": "Không gian",
+      "settings": {
+        "collection_list": [
+          "phong-ngủ",
+          "phong-khach",
+          "phong-bếp",
+          "phong-wc",
+          "phong-lam-viec"
+        ],
+        "layout_type": "bento",
+        "carousel_on_mobile": false,
+        "columns": 4,
+        "mobile_columns": "2",
+        "mobile_card_size": "60cqw",
+        "columns_gap": 8,
+        "bento_gap": 8,
+        "rows_gap": 8,
+        "max_collections": 4,
+        "icons_style": "arrow",
+        "icons_shape": "none",
+        "section_width": "page-width",
+        "gap": 12,
+        "color_scheme": "scheme-7",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "gp_shopify_original_section_622398514726437656": {
+      "type": "gp-section-622398514726437656",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "",
+        "ggAv6jZcLqq_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0793/7740/0040/files/2fed9fc92715da45.webp?v=1780480958",
+        "ggAv6jZcLqq_srcSet_mobile_src": "https://cdn.shopify.com/s/files/1/0793/7740/0040/files/2fed9fc92715da45.webp?v=1780480958",
+        "ggsyyotfBiK_background_desktop_video": "https://www.youtube.com/watch?v=cyzh48XRS4M",
+        "ggsyyotfBiK_background_desktop_videoHtml5": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "ggsyyotfBiK_background_mobile_video": "https://www.youtube.com/watch?v=cyzh48XRS4M",
+        "ggsyyotfBiK_background_mobile_videoHtml5": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "gglSnvYe7bY_text": "<p>CHẤT LIỆU: PLA - RỘNG x CAO: 9,7cm x 24cm&nbsp;</p>",
+        "ggy3C2XJDw-_label": "<p>Mua ngay</p>"
+      }
+    },
+    "gp_shopify_original_section_622407007839716344": {
+      "type": "gp-section-622407007839716344",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "",
+        "ggLiNocuiQ1_text": "<p>Sản Phẩm Bán Chạy&nbsp;</p>",
+        "gg_bXRG_nnC_label": "<p>Xem tất cả</p>",
+        "ggi5xK_ReTj_text": "<p>Chất liệu: PLA - Kích Thước: 9,7cm x 24cm (RxC)&nbsp;</p>",
+        "ggxBIM0BYBM_label": "Thêm vào giỏ hàng",
+        "ggxBIM0BYBM_outOfStockLabel": "Out of stock",
+        "ggxBIM0BYBM_unavailableLabel": "Unavailable",
+        "ggxBIM0BYBM_successMessage": "Add product to cart successfully",
+        "ggxBIM0BYBM_errorMessage": "Cannot add product to cart",
+        "ggTF16-CUxl_text": "<p>Chất liệu: PLA - Kích Thước: 9,7cm x 24cm (RxC)&nbsp;</p>",
+        "gglQ5_DdoaG_label": "Thêm vào giỏ hàng",
+        "gglQ5_DdoaG_outOfStockLabel": "Out of stock",
+        "gglQ5_DdoaG_unavailableLabel": "Unavailable",
+        "gglQ5_DdoaG_successMessage": "Add product to cart successfully",
+        "gglQ5_DdoaG_errorMessage": "Cannot add product to cart",
+        "ggiEE31l8Kk_text": "<p>Chất liệu: PLA - Kích Thước: 9,7cm x 24cm (RxC)&nbsp;</p>",
+        "gg2LP3PwQ-q_label": "Thêm vào giỏ hàng",
+        "gg2LP3PwQ-q_outOfStockLabel": "Out of stock",
+        "gg2LP3PwQ-q_unavailableLabel": "Unavailable",
+        "gg2LP3PwQ-q_successMessage": "Add product to cart successfully",
+        "gg2LP3PwQ-q_errorMessage": "Cannot add product to cart",
+        "ggZp7DVTmuS_text": "<p>Chất liệu: PLA - Kích Thước: 9,7cm x 24cm (RxC)&nbsp;</p>",
+        "ggO4damrMsA_label": "Thêm vào giỏ hàng",
+        "ggO4damrMsA_outOfStockLabel": "Out of stock",
+        "ggO4damrMsA_unavailableLabel": "Unavailable",
+        "ggO4damrMsA_successMessage": "Add product to cart successfully",
+        "ggO4damrMsA_errorMessage": "Cannot add product to cart",
+        "ggcuvknFTBs_text": "<p>Chất liệu: PLA - Kích Thước: 9,7cm x 24cm (RxC)&nbsp;</p>",
+        "ggNbDGJe7T4_label": "Thêm vào giỏ hàng",
+        "ggNbDGJe7T4_outOfStockLabel": "Out of stock",
+        "ggNbDGJe7T4_unavailableLabel": "Unavailable",
+        "ggNbDGJe7T4_successMessage": "Add product to cart successfully",
+        "ggNbDGJe7T4_errorMessage": "Cannot add product to cart"
+      }
+    },
+    "gp_shopify_original_section_622417840787424248": {
+      "type": "gp-section-622417840787424248",
+      "settings": {
+        "section_preload": "true",
+        "checksum": ""
+      }
+    },
+    "gp_shopify_original_section_622563145973498648": {
+      "type": "gp-section-622563145973498648",
+      "settings": {
+        "checksum": "",
+        "ggpidxyU4Iv_text": "Không Gian",
+        "ggpl-IyLl4v_label": "<p>Xem tất cả</p>",
+        "ggBjoyO2kvM_text": "<p><span style=\"background-color:transparent;color:#000000;\">Biến hóa căn phòng của bạn thành một không gian thư giãn đậm chất nghệ thuật với những </span><a href=\"https://codein3dprint.shop/collections/all\"><span style=\"background-color:transparent;color:#000000;\"><strong><u>sản phẩm decor in 3D độc lạ</u></strong></span></a></p>"
+      }
+    },
+    "marquee_xiHWqT": {
+      "type": "marquee",
+      "blocks": {
+        "logo_HwVqkp": {
+          "type": "logo",
+          "name": "t:names.logo",
+          "settings": {
+            "inverse": false,
+            "font": "heading",
+            "unit": "pixel",
+            "percent_width": 100,
+            "pixel_height": 24,
+            "custom_mobile_size": true,
+            "unit_mobile": "pixel",
+            "percent_width_mobile": 24,
+            "pixel_height_mobile": 16,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "logo_HwVqkp"
+      ],
+      "name": "t:names.marquee_section",
+      "settings": {
+        "movement_direction": "reverse",
+        "color_scheme": "scheme-aab7b220-47e5-494c-bcbc-8e35b1354908",
+        "padding-block-start": 24,
+        "padding-block-end": 24,
+        "gap_between_elements": 24
+      }
+    }
+  },
+  "order": [
+    "gp_shopify_original_section_622417840787424248",
+    "marquee_xiHWqT",
+    "gp_shopify_original_section_622407007839716344",
+    "gp_shopify_original_section_622398514726437656",
+    "gp_shopify_original_section_622563145973498648",
+    "collection_list_3ejxRy"
+  ]
+}
